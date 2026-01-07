@@ -1,0 +1,3 @@
+[submodule "pdfio"]
+	path = pdfio
+	url = git@github.com:michaelrsweet/pdfio.git
